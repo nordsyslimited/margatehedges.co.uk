@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-11-28",
+  "lastRun": "2026-11-29",
   "runType": "nightly-content",
   "articlesShipped": 1,
-  "slugs": ["bat-roosts-hedge-margate"],
+  "slugs": ["cloud-pruning-niwaki-margate"],
   "status": "ok",
-  "lastAuditAt": "2026-11-28T08:00:00Z",
+  "lastAuditAt": "2026-11-29T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 5,
-  "note": "1 auto-fix: sitemap.xml how-to/ lastmod corrected 2026-11-26→2026-11-28. 5 needs-review (all carry-forwards). MEDIUM: og:title missing on 18 structural pages. LOW: 9 articles missing explicit WCA 1981 name cite (3 touch timing). LOW: NordSys/Richard Lim in privacy.html lines 27+55. LOW: hedge-stump-removal noindex redirect stub on disk (correct, no action). LOW: TEMPLATES/how-to.md §2 author instruction stale vs AGENTS.md."
+  "issueCount": 3,
+  "note": "1 auto-fix: sitemap.xml how-to/ lastmod corrected 2026-11-28→2026-11-29. 3 needs-review (carry-forwards). MEDIUM: og:title/og:description missing on 14 structural pages. LOW: NordSys/Richard Lim in privacy.html lines 27+55. LOW: TEMPLATES/how-to.md §2 author stale (all articles already correct)."
 }
