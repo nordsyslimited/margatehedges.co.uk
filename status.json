@@ -4,8 +4,8 @@
   "articlesShipped": 1,
   "slugs": ["slow-worms-common-lizards-hedge-margate"],
   "status": "ok",
-  "lastAuditAt": "2026-11-30T08:00:00Z",
+  "lastAuditAt": "2026-12-01T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 4,
-  "note": "4 carry-forward audit items. MEDIUM - og:title/og:description missing on structural pages. LOW - privacy.html NordSys/Richard Lim. LOW - TEMPLATES/how-to.md §2 author stale. LOW - received-section-154-notice BreadcrumbList in individual article."
+  "issueCount": 7,
+  "note": "7 needs-review items (3 new, 4 carry-forward). NEW: orphan redirect stub hedge-stump-removal; WCA 1981 missing on 4 cutting articles; noindex stubs in sitemap.xml. CARRY-FORWARD: og:title/og:description on structural pages (MEDIUM); privacy.html NordSys/Richard Lim (LOW); TEMPLATES author stale (LOW); received-section-154 BreadcrumbList (LOW). No auto-fixes applied — all technical checks clean."
 }
