@@ -4,8 +4,8 @@
   "articlesShipped": 1,
   "slugs": ["slow-worms-common-lizards-hedge-margate"],
   "status": "ok",
-  "lastAuditAt": "2026-12-01T08:00:00Z",
+  "lastAuditAt": "2026-12-02T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 7,
-  "note": "7 needs-review items (3 new, 4 carry-forward). NEW: orphan redirect stub hedge-stump-removal; WCA 1981 missing on 4 cutting articles; noindex stubs in sitemap.xml. CARRY-FORWARD: og:title/og:description on structural pages (MEDIUM); privacy.html NordSys/Richard Lim (LOW); TEMPLATES author stale (LOW); received-section-154 BreadcrumbList (LOW). No auto-fixes applied — all technical checks clean."
+  "issueCount": 3,
+  "note": "3 carry-forward needs-review items. Auto-fixed: banned word 'robust' in myrtus article. CARRY-FORWARD: orphan redirect stub hedge-stump-removal (LOW); privacy.html NordSys/Richard Lim (LOW); received-section-154 BreadcrumbList JSON-LD (LOW). All technical checks clean."
 }
