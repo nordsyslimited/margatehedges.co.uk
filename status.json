@@ -4,8 +4,8 @@
   "articlesShipped": 1,
   "slugs": ["slow-worms-common-lizards-hedge-margate"],
   "status": "ok",
-  "lastAuditAt": "2026-12-02T08:00:00Z",
+  "lastAuditAt": "2026-12-03T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 3,
-  "note": "3 carry-forward needs-review items. Auto-fixed: banned word 'robust' in myrtus article. CARRY-FORWARD: orphan redirect stub hedge-stump-removal (LOW); privacy.html NordSys/Richard Lim (LOW); received-section-154 BreadcrumbList JSON-LD (LOW). All technical checks clean."
+  "issueCount": 4,
+  "note": "4 needs-review items (1 new + 3 carry-forward). Auto-fixed: nothing today. NEW: staged-hedge-reduction missing WCA 1981 citation (LOW). CARRY-FORWARD: orphan redirect stub hedge-stump-removal (LOW); privacy.html NordSys/Richard Lim (LOW); received-section-154 BreadcrumbList JSON-LD (LOW). Today's article hedge-base-wildflower-margin passes all checks."
 }
