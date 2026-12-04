@@ -4,8 +4,8 @@
   "articlesShipped": 1,
   "slugs": ["slow-worms-common-lizards-hedge-margate"],
   "status": "ok",
-  "lastAuditAt": "2026-12-03T08:00:00Z",
+  "lastAuditAt": "2026-12-04T08:00:00Z",
   "auditStatus": "issues",
   "issueCount": 4,
-  "note": "4 needs-review items (1 new + 3 carry-forward). Auto-fixed: nothing today. NEW: staged-hedge-reduction missing WCA 1981 citation (LOW). CARRY-FORWARD: orphan redirect stub hedge-stump-removal (LOW); privacy.html NordSys/Richard Lim (LOW); received-section-154 BreadcrumbList JSON-LD (LOW). Today's article hedge-base-wildflower-margin passes all checks."
+  "note": "4 needs-review items (1 new + 3 carry-forward). Auto-fixed: nothing today. NEW: TEMPLATES/how-to.md §2 prose still says 'Richard Lim' author despite example showing Organization. CARRY-FORWARD: privacy.html NordSys/Richard Lim (LOW); received-section-154 extra BreadcrumbList JSON-LD (LOW); staged-hedge-reduction missing explicit WCA 1981 name (LOW). All routine checks clean: no em-dashes, no filler, no broken links, no missing SEO tags, no missing sitemap entries."
 }
