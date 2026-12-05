@@ -4,8 +4,8 @@
   "articlesShipped": 1,
   "slugs": ["slow-worms-common-lizards-hedge-margate"],
   "status": "ok",
-  "lastAuditAt": "2026-12-04T08:00:00Z",
+  "lastAuditAt": "2026-12-05T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 4,
-  "note": "4 needs-review items (1 new + 3 carry-forward). Auto-fixed: nothing today. NEW: TEMPLATES/how-to.md §2 prose still says 'Richard Lim' author despite example showing Organization. CARRY-FORWARD: privacy.html NordSys/Richard Lim (LOW); received-section-154 extra BreadcrumbList JSON-LD (LOW); staged-hedge-reduction missing explicit WCA 1981 name (LOW). All routine checks clean: no em-dashes, no filler, no broken links, no missing SEO tags, no missing sitemap entries."
+  "issueCount": 6,
+  "note": "6 needs-review items (2 new + 4 carry-forward). Auto-fixed: nothing today. NEW: formal-hedges-front-gardens-cliftonville missing explicit WCA 1981 citation (references nest check but not the Act); holiday-let-hedge-maintenance missing WCA 1981 citation in cut-windows section. CARRY-FORWARD: TEMPLATES/how-to.md §2 prose still says Richard Lim author (LOW); privacy.html NordSys/Richard Lim (LOW); received-section-154 extra BreadcrumbList JSON-LD (LOW); staged-hedge-reduction missing explicit WCA 1981 name (LOW). All routine checks clean: no em-dashes, no filler, no broken links, no missing SEO tags, no missing sitemap entries."
 }
