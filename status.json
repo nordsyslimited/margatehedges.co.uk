@@ -4,8 +4,8 @@
   "articlesShipped": 1,
   "slugs": ["slow-worms-common-lizards-hedge-margate"],
   "status": "ok",
-  "lastAuditAt": "2026-12-06T08:00:00Z",
+  "lastAuditAt": "2026-12-07T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 6,
-  "note": "6 needs-review items (all carry-forwards from 2026-12-05). Auto-fixed: sitemap how-to/ lastmod updated from 2026-11-29 to 2026-12-06 after today's index update. Carry-forwards: received-section-154 extra BreadcrumbList JSON-LD (LOW); privacy.html NordSys/Richard Lim ICO judgment call (LOW); staged-hedge-reduction missing explicit WCA 1981 name (LOW); TEMPLATES/how-to.md §2 out-of-date author (LOW); formal-hedges-front-gardens missing explicit WCA 1981 (LOW); holiday-let-hedge-maintenance missing explicit WCA 1981 (LOW). All routine checks clean. New article hedgerow-standard-trees passes all requirements."
+  "issueCount": 5,
+  "note": "5 needs-review items. Auto-fixed: sitemap missing services/hedge-planting.html and services/hedge-removal.html (lastmod 2026-11-15). Carry-forwards: received-section-154 extra BreadcrumbList JSON-LD (LOW); privacy.html NordSys/Richard Lim ICO judgment call (LOW); staged-hedge-reduction missing explicit WCA 1981 (LOW); formal-hedges-front-gardens missing explicit WCA 1981 (LOW); holiday-let-hedge-maintenance missing explicit WCA 1981 (LOW). All other checks clean: no broken links, no em-dashes, no banned filler, no missing theme-color/canonical/description, no missing analytics.js, all bots in robots.txt, two new articles pass story-led requirement."
 }
