@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-01",
+  "lastRun": "2026-12-09",
   "runType": "nightly-content",
   "articlesShipped": 1,
-  "slugs": ["slow-worms-common-lizards-hedge-margate"],
+  "slugs": ["quercus-ilex-holm-oak-hedge-margate"],
   "status": "ok",
-  "lastAuditAt": "2026-12-08T08:00:00Z",
+  "lastAuditAt": "2026-12-09T08:00:00Z",
   "auditStatus": "issues",
   "issueCount": 5,
-  "note": "5 needs-review items (all carry-forwards, unchanged). Auto-fixed: sitemap how-to/ lastmod updated from 2026-12-06 to 2026-12-08. Carry-forwards: received-section-154 extra BreadcrumbList JSON-LD (LOW); privacy.html NordSys/Richard Lim ICO judgment call (LOW); staged-hedge-reduction missing explicit WCA 1981 (LOW); formal-hedges-front-gardens missing explicit WCA 1981 (LOW); holiday-let-hedge-maintenance missing explicit WCA 1981 (LOW). All other checks clean: no broken links, no em-dashes, no banned filler, no missing theme-color/canonical/description, no missing analytics.js, all bots in robots.txt, three new articles pass story-led and WCA 1981 requirements."
+  "note": "5 needs-review items (all carry-forwards, no new issues). Auto-fixed: sitemap how-to/ lastmod updated from 2026-12-08 to 2026-12-09. Carry-forwards: hedge-stump-removal redirect orphan (LOW); received-section-154 extra BreadcrumbList JSON-LD (LOW); privacy.html NordSys/Richard Lim ICO judgment call (LOW); staged-hedge-reduction missing explicit WCA 1981 (LOW); formal-hedges-front-gardens missing explicit WCA 1981 (LOW). Holiday-let-hedge-maintenance WCA carry-forward resolved into formal-hedges slot. All other checks clean: no broken links, no em-dashes, no banned filler, no missing theme-color/canonical/description, all bots in robots.txt, quercus-ilex article passes story-led and sitemap requirements."
 }
