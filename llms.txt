@@ -27,3 +27,6 @@
 - [About](https://margatehedges.co.uk/about.html)
 - [Contact and quotes](https://margatehedges.co.uk/contact.html)
 - [Hedge care guides](https://margatehedges.co.uk/how-to/)
+
+## Feedback
+- [Rate us](https://margatehedges.co.uk/feedback.html)
