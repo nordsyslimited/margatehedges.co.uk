@@ -388,3 +388,9 @@ form.form-grid button.btn.btn-primary{background-color:#bd463b!important;backgro
   html body nav.primary a { white-space: nowrap; }
   html body header.site a.brand { white-space: nowrap; flex-shrink: 0; }
 }
+
+/* TABLE-FIT wide tables scroll inside the page on phones 2026-12-23 */
+@media (max-width: 700px) {
+  table { display: block; width: auto !important; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  article, .prose { min-width: 0; max-width: 100%; }
+}
