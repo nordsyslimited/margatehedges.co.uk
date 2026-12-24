@@ -120,14 +120,14 @@ $plain = "New hedge enquiry, margatehedges.co.uk\n\n"
        . "Job details:\n{$message}\n";
 
 // The Resend account is in sandbox mode - emails can only go to the
-// account owner (bluebucketuk@gmail.com) until margatehedges.co.uk
+// account owner (nordsyslimited@gmail.com) until margatehedges.co.uk
 // is verified as a sending domain. Once verified, switch `from` to
 // "Margate Hedges & Tree Services <hello@margatehedges.co.uk>" and `to` to
 // "hello@margatehedges.co.uk" (which will forward to
 // the site owner's inbox via the cPanel forwarder).
 $payload = [
-    'from'     => 'Margate Hedges <onboarding@resend.dev>',
-    'to'       => ['bluebucketuk@gmail.com'],
+    'from'     => 'Margate Hedges <noreply@sandwichlawnmowing.co.uk>',
+    'to'       => ['nordsyslimited@gmail.com'],
     'reply_to' => $email,
     'subject'  => $subject,
     'html'     => $html,
